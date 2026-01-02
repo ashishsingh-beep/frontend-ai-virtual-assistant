@@ -1,0 +1,27 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Node
+node_modules/
+
+# Build output
+/dist/
+/.vite/
+/.cache/
+coverage/
+
+# Env files
+.env
+.env.*.local
+
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
